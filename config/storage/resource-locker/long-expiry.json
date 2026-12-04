@@ -19,7 +19,7 @@
             "@id": "urn:solid-server:default:FileSystemResourceLocker"
           }
         },
-        "expiration": 30000
+        "expiration": 120000
       }
     }
   ]

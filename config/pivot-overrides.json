@@ -120,23 +120,6 @@
           }
         }
       }
-    },
-    {
-      "comment": "Scope the adapter sweep to its own container. Requires the @id added to the installed CSS adapter-factory.json by the patch-package override.",
-      "@type": "Override",
-      "overrideInstance": { "@id": "urn:solid-server:default:ExpiringAdapterStorage" },
-      "overrideParameters": {
-        "@type": "WrappedExpiringStorage",
-        "source": {
-          "@type": "MaxKeyLengthStorage",
-          "source": {
-            "@type": "JsonResourceStorage",
-            "source": { "@id": "urn:solid-server:default:ResourceStore_Backend" },
-            "baseUrl": { "@id": "urn:solid-server:default:variable:baseUrl" },
-            "container": "/.internal/idp/adapter/"
-          }
-        }
-      }
     }
   ]
 }
