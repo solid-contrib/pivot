@@ -37,8 +37,8 @@
   ],
   "dependencies": {
     "@inrupt/solid-client-authn-core": "^3.1.1",
-    "@solid/community-server": "^7.3.0",
-    "mashlib": "^3.0.0",
+    "@solid/community-server": "^7.3.1",
+    "mashlib": "^3.1.2",
     "patch-package": "^8.0.1",
     "rdflib": "^2.4.1"
   },
